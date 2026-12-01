@@ -1,7 +1,7 @@
 import api.get_next_train as get_next_train
 import gpiozero
 import time
-import map.stops_led as stops_led
+import utils.stops_led as stops_led
 
 def update_display(stop_id):
     stop_name = stops_led.get_stop_name(stop_id)
