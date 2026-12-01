@@ -1,4 +1,4 @@
-from get_next_train import get_next_train
+from api.get_next_train import get_next_train
 from gpiozero import Button
 from signal import pause
 

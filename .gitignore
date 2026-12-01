@@ -1,5 +1,6 @@
 # Byte-compiled / optimized / DLL files
 
+mbta-led-map/
 test.py
 
 __pycache__/
