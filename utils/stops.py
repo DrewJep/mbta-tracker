@@ -13,7 +13,6 @@ def main():
     stops_optimized = dict()
     for stop in stops:
         stops_optimized[stop['id']] = stop['attributes']['name']
-        print(stop['id'], stop['attributes']['name'])
     with open("stops.pickle", "wb") as file:
          pickle.dump(stops_optimized, file, protocol=pickle.HIGHEST_PROTOCOL)
 
